@@ -1,0 +1,8 @@
+Flask>=3.0,<4.0
+Werkzeug>=3.0,<4.0
+opencv-python>=4.8
+mediapipe>=0.10
+numpy>=1.24
+pygame>=2.5
+Pillow>=10.0
+requests>=2.31
